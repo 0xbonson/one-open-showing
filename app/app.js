@@ -743,4 +743,6 @@ $('form').onsubmit = (e) => {
   render();
 };
 render();
+$('loading').remove();
+$('seattle').hidden = false;
 if (rehearsal) preview();

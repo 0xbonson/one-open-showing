@@ -1,5 +1,5 @@
 'use strict';
-const cacheName = 'open-showing-static-v2-' + self.registration.scope;
+const cacheName = 'open-showing-static-v3-' + self.registration.scope;
 const files = [
   'community.html',
   'community.css',

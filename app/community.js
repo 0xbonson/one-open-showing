@@ -359,6 +359,7 @@ async function start() {
   }
   setUp();
   show(guestOnly ? (decision ? 'notice' : 'guest') : 'desk');
+  document.querySelector('nav').hidden = false;
 }
 for (const id of ['arrival', 'leave']) {
   for (let t = id === 'arrival' ? 0 : 15; t <= (id === 'arrival' ? 1425 : 1920); t += 15)
