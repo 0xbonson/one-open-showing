@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,920
+What time could you stay for the whole film?
+
+2
+00:00:05,000 --> 00:00:09,920
+Twelve simulated replies. Moving captions helps five but leaves three out.
+
+3
+00:00:10,000 --> 00:00:14,920
+Keep Thursday and add Saturday. Nine replies now fit.
+
+4
+00:00:15,000 --> 00:00:19,920
+Three still miss out. Ask what kept them from attending.
+
+5
+00:00:20,000 --> 00:00:24,920
+Could a partner cover part of the cost? Try your own numbers.
+
+6
+00:00:25,000 --> 00:00:29,920
+Review the draft with the community before announcing showtimes.

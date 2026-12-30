@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173735">
+<title>One Open Showing | Audience desk</title>
+<link rel="icon" href="assets/mark.svg"><link rel="manifest" href="cinema.webmanifest">
+<link rel="stylesheet" href="community.css">
+</head>
+<body>
+<header><strong><img src="assets/mark.svg" width="29" height="24" alt="">One Open Showing</strong>
+<nav aria-label="Audience desk"><button data-view="desk">Compare</button><button data-view="guest">Guest form</button><button data-view="pilot">Pilot costs</button><button data-view="notice">Notice</button></nav></header>
+<main>
+<div id="context"><span id="venue"></span><span id="mode"></span></div>
+<p id="error" role="alert"></p>
+<section id="desk" hidden>
+<h1>Who loses a show?</h1>
+<p id="premise"></p>
+<div class="stage">
+<div class="auditorium">
+<div class="screen" aria-hidden="true"></div>
+<div id="seats" aria-hidden="true"></div>
+<div id="legend"></div>
+<small id="unit">Each seat represents a response. These are not bookings.</small>
+</div>
+<div class="decision">
+<label for="time">Compare a new captioned time</label><select id="time"></select>
+<div id="actions"><button id="move">Move captions</button><button id="add">Add a show</button></div>
+<div role="status" aria-atomic="true"><h2 id="score"></h2><p id="detail"></p><p id="cost"></p></div>
+<button class="primary" id="record">Choose for review</button>
+</div></div>
+<div class="tools"><button id="download">Save for planner</button><button id="csv">Export totals</button><button id="load">Load planner file</button><input id="file" type="file" accept=".json" hidden><button id="reset">Restart demo</button><button id="refresh" hidden>Refresh totals</button></div>
+<div class="analysis">
+<section><h2>Compare the week</h2><p>How many responses fit at least one whole film?</p><table><thead><tr><th>New start</th><th>Move</th><th>Add</th></tr></thead><tbody id="comparison"></tbody></table></section>
+<section><h2>What gets in the way?</h2><p>Bars show the share still without a time for each barrier.</p><div id="barriers"></div>
+<p id="method"></p><p>Use these counts to ask better questions. A response is a time window. Someone can respond more than once.</p></section>
+</div>
+</section>
+<section id="guest" class="narrow" hidden>
+<h1>When could you stay for the whole film?</h1>
+<p>Open captions put speech and sounds on the cinema screen. Choose one day and the time you can be inside the theater.</p>
+<form id="form">
+<label>Day<select id="day"></select></label>
+<div class="pair"><label>Arrive at<select id="arrival"></select></label><label>Leave by<select id="leave"></select></label></div>
+<label>What limits your choices?<select id="barrier"></select></label>
+<p id="personal" role="status"></p>
+<small id="privacy"></small>
+<button class="primary" id="submit">Count this response</button>
+</form>
+<p id="receipt" role="status"></p><button id="again" hidden>Enter another response</button>
+<button id="paper">Print a blank form</button>
+</section>
+<section id="pilot" class="narrow" hidden>
+<h1>What would one extra show cost?</h1>
+<p>Test a monthly plan for one venue. Guests participate free. The venue pays for planning. A community partner can cover part of the extra operating cost.</p>
+<p>These are editable examples in US dollars. No money changes hands.</p>
+<form id="budget"><div class="pair">
+<label>Monthly venue fee<input id="fee" type="number" min="0" max="100000" step=".01" value="40" required></label>
+<label>Monthly service cost<input id="service" type="number" min="0" max="100000" step=".01" value="15" required></label>
+<label>Cost per extra OC show<input id="labor" type="number" min="0" max="100000" step=".01" value="30" required></label>
+<label>Partner credit per show<input id="credit" type="number" min="0" max="100000" step=".01" value="10" required></label>
+<label>Extra shows per month<input id="volume" type="number" min="1" max="500" value="4" required></label>
+<label>Margin per extra ticket<input id="ticket" type="number" min=".01" max="100000" step=".01" value="6" required></label></div></form>
+<div id="economics" role="status"></div>
+<p>Ticket margin means revenue left after variable costs. Check local costs, licensing and staffing with the cinema. Responses cannot predict ticket sales.</p>
+<h2>How to test the idea</h2>
+<p>Invite a theater and a local Deaf community group to compare two similar weeks. Count requests gained and lost and time spent planning. Ask the venue what it would pay after the trial. No pilot has taken place.</p>
+</section>
+<section id="notice" class="narrow" hidden>
+<h1>Community notice</h1><p id="outcome" role="status"></p><div id="times"></div>
+<p>This is a planning exercise. Confirm captions and showtimes directly with the venue before making a trip. The venue’s official request process is separate.</p>
+<button id="print">Print notice</button><button id="check" hidden>Check for a decision</button>
+</section>
+<section id="blank" hidden><h1>When can you attend?</h1><p id="title"></p><p>Open captions put speech and sounds on screen for everyone. Please give a facilitator one time window. Leave out your name and contact details.</p>
+<p>Day ________________________________________</p><p>Arrive at ____________________________________</p><p>Leave by ____________________________________</p><p>Optional. Circle the main barrier.</p><p>Ride home · Work hours · Care duties · Other</p>
+<p>This is a planning exercise. It does not reserve a seat or replace a formal accessibility request.</p></section>
+<footer><a href="index.html" id="planner">Open weekly planner</a><span id="foot">Local planning exercise. No tickets or messages are sent.</span></footer>
+</main>
+<script src="engine.js"></script><script src="samples.js"></script><script src="audience.js"></script><script src="community.js"></script>
+</body></html>

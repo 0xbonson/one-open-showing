@@ -1,0 +1,43 @@
+{
+  "title": "Pines on Air",
+  "release": "2026-05-08",
+  "week": 3,
+  "length": 120,
+  "shows": [
+    {
+      "day": 0,
+      "time": 1005,
+      "room": 1,
+      "oc": false,
+      "fixed": true
+    },
+    {
+      "day": 1,
+      "time": 560,
+      "room": 2,
+      "oc": false,
+      "fixed": false
+    },
+    {
+      "day": 3,
+      "time": 1050,
+      "room": 1,
+      "oc": true,
+      "fixed": false
+    },
+    {
+      "day": 4,
+      "time": 1140,
+      "room": 2,
+      "oc": false,
+      "fixed": false
+    },
+    {
+      "day": 5,
+      "time": 830,
+      "room": 1,
+      "oc": false,
+      "fixed": false
+    }
+  ]
+}

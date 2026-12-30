@@ -1,0 +1,9 @@
+*
+!*.js
+!*.cjs
+!*.css
+!index.html
+!community.html
+!cinema.webmanifest
+!assets/
+!assets/*

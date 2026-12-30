@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 100" preserveAspectRatio="none">
+<defs><path id="fir" d="M0 0l-9 35 5-2-11 24 7-3-14 27 9-4-17 33 11-6-19 34 36-8v20h5v-20l34 8-19-34 12 6-18-34 11 5-16-27 9 3L4 33l5 2z"/>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f79758"/><stop offset=".47" stop-color="#ffce70"/><stop offset=".9" stop-color="#ffedaa"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#161829"/><stop offset=".23" stop-color="#161829" stop-opacity=".92"/><stop offset=".59" stop-color="#161829" stop-opacity="0"/></linearGradient>
+</defs>
+
+<path fill="url(#sky)" d="M0 0h480v100H0z"/>
+<circle cx="332" cy="46" r="37" fill="#fff6c7"/>
+<path fill="#ffd984" d="M166 29l95-5 73 2-70 3zm148 6 121-6 29 3-37 4zm13-20 79-4 19 2z"/>
+<path fill="#ed8853" d="M0 15l205 16 23-7 44 26 37-11 42 21 35-14 15 5 33-18 46 9v58H0z"/>
+<path fill="#be5341" d="M0 26l211 5 57 26 22-5 40 13 24-12 19 4 53-23 54 1v65H0z"/>
+<path fill="#86364a" d="M0 33l190-11 94 44 11-2 27 12 79-21 79-40v85H0z"/>
+<g transform="translate(315 -44) scale(.44)"><g stroke="#3a2638" fill="none" stroke-width="4"><path d="M126 290l-12-109h-3v-44h-3m4 0 8 44-7 109m-13-110h27m-25-15h19m-17-13h15" stroke-width="2"/><path d="M117 267l-1 19"/></g>
+<g fill="#48243a"><path d="M75 193h84v11H75zm-6-2 48-20 48 20zm12 11h73v37H81z"/><path d="M68 235h95v7H68z"/></g>
+<path d="M85 206h65v19H85z" fill="#ffba4c"/><path d="M104 206v20m25-20v20m-59 8v-9h92v10m-75 6-12 86m70-86 12 86m-71-84 65 57-72 25m66-82-65 57 74 25" fill="none" stroke="#39243b" stroke-width="5"/>
+<path d="M320 263L151 211v12l169 97" fill="#ffdf7e" opacity=".8"/>
+</g>
+<g fill="#532940"><use xlink:href="#fir" transform="translate(152 66) scale(0.36)"/><use xlink:href="#fir" transform="translate(159 58) scale(0.25)"/><use xlink:href="#fir" transform="translate(166 65) scale(0.25)"/><use xlink:href="#fir" transform="translate(173 54) scale(0.36)"/><use xlink:href="#fir" transform="translate(180 66) scale(0.25)"/><use xlink:href="#fir" transform="translate(187 65) scale(0.25)"/><use xlink:href="#fir" transform="translate(194 50) scale(0.36)"/><use xlink:href="#fir" transform="translate(201 54) scale(0.36)"/><use xlink:href="#fir" transform="translate(208 47) scale(0.31)"/><use xlink:href="#fir" transform="translate(215 51) scale(0.31)"/><use xlink:href="#fir" transform="translate(222 59) scale(0.31)"/><use xlink:href="#fir" transform="translate(229 63) scale(0.25)"/><use xlink:href="#fir" transform="translate(236 49) scale(0.31)"/><use xlink:href="#fir" transform="translate(243 48) scale(0.36)"/><use xlink:href="#fir" transform="translate(250 66) scale(0.36)"/><use xlink:href="#fir" transform="translate(257 62) scale(0.31)"/><use xlink:href="#fir" transform="translate(264 64) scale(0.31)"/><use xlink:href="#fir" transform="translate(271 59) scale(0.36)"/><use xlink:href="#fir" transform="translate(278 52) scale(0.31)"/><use xlink:href="#fir" transform="translate(285 63) scale(0.36)"/><use xlink:href="#fir" transform="translate(405 49) scale(0.25)"/><use xlink:href="#fir" transform="translate(413 47) scale(0.31)"/><use xlink:href="#fir" transform="translate(421 45) scale(0.25)"/><use xlink:href="#fir" transform="translate(429 54) scale(0.31)"/><use xlink:href="#fir" transform="translate(437 46) scale(0.36)"/><use xlink:href="#fir" transform="translate(445 49) scale(0.36)"/><use xlink:href="#fir" transform="translate(453 44) scale(0.25)"/><use xlink:href="#fir" transform="translate(461 57) scale(0.36)"/><use xlink:href="#fir" transform="translate(469 64) scale(0.36)"/><use xlink:href="#fir" transform="translate(477 49) scale(0.25)"/><path d="M0 43l220 12 110 32 49-11 101-28v52H0z"/></g>
+<path fill="#ffb658" d="M320 85l48 4-25 6 26 5h-22l-12-5 23-6z"/>
+<g fill="#231f34"><path d="M0 35l175-7 89 51 52 21H0zm393 65 87-42v42z"/>
+<use xlink:href="#fir" transform="translate(168 -23) scale(1.2)"/><use xlink:href="#fir" transform="translate(212 14) scale(.7)"/><use xlink:href="#fir" transform="translate(246 36) scale(.53)"/><use xlink:href="#fir" transform="translate(268 63) scale(.32)"/><use xlink:href="#fir" transform="translate(414 56) scale(.4)"/><use xlink:href="#fir" transform="translate(432 26) scale(.6)"/><use xlink:href="#fir" transform="translate(470 -22) scale(1.2)"/></g>
+<path d="M0 0h480v100H0z" fill="url(#shade)"/>
+</svg>

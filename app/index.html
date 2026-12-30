@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Open Showing | Washington screening planner</title>
+<meta name="description" content="Test a film's open-caption schedule against Washington's 2026 timing rules before posting showtimes.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="samples.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<main id="seattle">
+<aside>
+<div id="poster">
+<strong class="brand"><img alt="" src="assets/mark.svg" width="30" height="24">One Open Showing</strong>
+<div class="movie"><b id="film"></b><span id="duration"></span></div>
+<label class="examples">Scenario<select id="examples" aria-label="Example schedules"><option value="0">Opening Friday</option><option value="1">Two promises</option><option value="2">Week three</option><option value="3">Seattle rehearsal</option></select><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 10l7 6 7-6"/></svg></label>
+</div>
+</aside>
+<section class="schedule" aria-label="Showtimes">
+<nav><button id="rules"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 1 0 0 18M12 7v5l3 2"/></svg>Timing rules</button><button id="edit"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l4 4M4 20l5-1L21 7l-4-4L5 15z"/></svg>Edit schedule</button><button class="outline" id="print"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h5"/></svg>Staff sheet</button></nav><section class="result"><div aria-live="polite" aria-atomic="true"><h1 id="outcome"></h1><p id="why"></p></div><button id="resolve" class="primary"></button></section>
+<div id="research" hidden><p>These 18 starts and the two-hour runtime come from a Seattle listing checked on December 30, 2026. We invented the opening week, room, promises and guest request.</p><a href="https://www.siff.net/cinema/in-theaters/werwulf" target="_blank" rel="noopener">Original SIFF listing</a></div>
+<div class="line"><h2 id="dates"></h2><span id="week"></span></div>
+<div id="shows"></div>
+<div class="key"><span><b>OC</b> Open captions</span><span><svg aria-hidden="true" viewBox="0 0 18 18" width="15" height="15"><g stroke="currentColor" fill="none" stroke-width="1.6"><rect x="3" y="7.5" width="12" height="9" rx="2"/><path d="M5.5 7.5V5a3.5 3.5 0 017 0v2.5"/></g></svg>Fixed</span><button id="undo" hidden>Undo</button><button id="reset"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 5v5h5"/></svg>Reset</button></div>
+<p id="intro"></p>
+<footer><span id="context"></span><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=49.60.540" target="_blank" rel="noopener">Washington law effective January 2026</a></footer>
+</section></main>
+<dialog id="help" aria-labelledby="helpTitle">
+<div class="line"><h2 id="helpTitle">Timing rules</h2><button class="close">Close</button></div>
+<p>Open captions put dialogue and sounds on the main screen for everyone. Mark a screening OC only if staff can deliver it. Fixed rows protect existing promises and screenings you cannot change.</p>
+<h3>Which theaters?</h3>
+<p>Use this weekly check for one indoor Washington theater with compatible digital projection. Assume an operator with at least five theaters in Washington and a film with an open-caption version distributed and at least five scheduled screenings at this theater across its run.</p>
+<p>Operators with four or fewer theaters may choose this schedule or the separate request process. That process, including the eight calendar day provision, is outside this tool.</p>
+<h3>First two release weeks</h3>
+<p>Each week needs at least two OC screenings. One must start Friday evening or during the weekend window below. Avoidable overlaps for the same film at the same theater count once. Confirm the exception with staff if avoiding overlap is impracticable.</p>
+<h3>Week three onward</h3>
+<p>One OC show in the window is enough for this timing check. Monday through Thursday evening starts now qualify too.</p>
+<ul><li>Friday from 6 PM through 11 PM</li><li>Saturday and Sunday from 11 AM through 11 PM</li><li>Monday through Thursday from 6 PM through 10 PM after week two</li></ul>
+<p>We count whole minutes strictly inside the law’s stated boundaries. A selected start right on a boundary such as Friday at 5:59 PM puts listings on hold for review. Suggestions skip those starts. Release weeks here are seven local calendar dates from the release date. Enter the full occupied time for this film. Check any unusual timing, time change or overlap manually.</p>
+<p>Staff still need to confirm other weeks, exceptions, working closed-caption equipment, a website contact, OC advertising and records for at least one year. This planning aid cannot establish compliance.</p>
+<a href="https://app.leg.wa.gov/RCW/default.aspx?cite=49.60.540" target="_blank" rel="noopener">Read the John Waldo Act</a>
+<p class="communityLink"><a href="community.html">Compare audience requests</a> with a file from Staff sheet.</p>
+</dialog>
+<dialog id="preview" aria-labelledby="previewTitle">
+<div class="line"><h2 id="previewTitle">Try this change</h2><button class="close">Cancel</button></div>
+<section id="request" hidden>
+<label class="guestToggle"><input id="compareGuest" type="checkbox" aria-controls="availability">Check a guest’s availability</label>
+<div id="availability" hidden>
+<label>Guest day<select id="guestDay"></select></label>
+<label>Arrives at<select id="arrival"></select></label>
+<label>Leaves by<select id="leave"></select></label>
+</div>
+</section>
+<section id="which" hidden>
+<h3 id="whichLabel"></h3><div id="choices" role="group" aria-labelledby="whichLabel"></div>
+</section>
+<div id="feedback" role="status" aria-atomic="true"><b id="count"></b><span id="match"></span></div><div id="changes"></div><p id="reason"></p>
+<button class="primary" id="accept">Apply to draft</button>
+</dialog>
+<dialog id="editor" aria-labelledby="editTitle">
+<div class="line"><h2 id="editTitle">Edit schedule</h2><button class="close">Cancel</button></div>
+<p>One film at one theater. Enter local times for one release week. Use a date like May 8, 2026 and times like 7 PM or 7:15 PM. Switching weeks changes the dates of these rows. Save a copy first to keep another week.</p>
+<form id="form">
+<div class="fields">
+<label>Film<input id="name" required maxlength="60"></label>
+<label>Release date<input id="release" required placeholder="May 8, 2026" maxlength="24"></label>
+<label>Week<input id="number" type="number" min="1" max="52" required></label>
+<label>Minutes<input id="length" type="number" min="1" max="480" required></label>
+</div>
+<p id="range"></p>
+<p>Mark public OC promises as fixed. Use fixed off for screenings that cannot change. Editing a fixed row here revises the original schedule.</p>
+<p id="training" hidden>Seattle practice schedule. Listing copy stays off for this file, including edits.</p><div id="rows"></div>
+<button type="button" id="add">Add a show</button>
+<p id="error" role="alert"></p>
+<div class="tools"><button class="primary">Use schedule</button><button type="button" id="load">Open saved file</button><input hidden type="file" id="file" accept=".json,application/json"></div>
+</form></dialog>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+<div class="line"><h2 id="sheetTitle">Staff sheet</h2><button class="close">Close</button></div>
+<div id="report"></div>
+<div class="tools"><button class="primary" id="paper">Print sheet</button><button id="save">Save schedule</button><button id="listing">Copy OC listings</button></div>
+<p role="status" id="saved"></p>
+</dialog>
+<article id="printable"></article>
+</body></html>
