@@ -36,16 +36,16 @@ The [John Waldo Act, RCW 49.60.540](https://app.leg.wa.gov/RCW/default.aspx?cite
 - [Mountain State Spotlight, June 14, 2026](https://mountainstatespotlight.org/2026/06/14/deaf-hard-of-hearing-open-captions/) describes children in West Virginia struggling with caption glasses that fit poorly or lost power. That account explains why on-screen captions can matter. It cannot measure scheduling errors in Washington.
 - [Ready Theatre Systems](https://rts-solutions.com/features/film-scheduling) describes scheduling, copying dates and assigning amenities. This prototype takes a proposed week and tests its OC labels under timing constraints. No integration or claim of market exclusivity is implied.
 
-## What was reused and who did what
+## Project credits
 
-The entrant chose the US focus, required a current 2026 problem, supplied competition and design references and challenged the original evidence and interface. OpenAI Codex assisted substantially with research, the choice of the scheduling problem, design, implementation, original illustration and scenario work, tests, writing and demo production. No manual field testing by the entrant is claimed.
+I questioned whether the evidence still supported the original idea, supplied design references and guided the redesign. OpenAI Codex contributed to the scheduling concept, research, code, illustrations, sample data, tests, pilot proposal, writing and both demos.
 
-An earlier project iteration explored lending individual caption devices. This version retains the working title, original film illustrations, icon and parts of the demo production work. It develops an earlier Washington timing experiment into an editable weekly planner with fixed promises, a search for changes, a staff review and repeatable tests. The earlier loan scenario is outside this version.
+The first prototype explored lending caption devices. I kept its name, film illustrations, icon and parts of the demo. The planner extends an earlier Washington scheduling experiment with editable weeks, locked promises and a staff review.
 
 [DM Sans](assets/dmsans-OFL.txt) and [DM Serif Display](assets/dmserifdisplay-OFL.txt) are bundled under the SIL Open Font License 1.1. The demo uses actual prototype states, an illustrative cinema scene, a reconstructed pointer, edited captions and synthesized wave and click effects. Chrome and Playwright captured the interface. Node.js, Python and FFmpeg supported tests and production. No film footage, cloned voice, user records or external music are used. The app makes no model calls.
 
-The visual references supplied by the entrant included MotionSites, Recent and 60fps.design. The planner uses original poster layouts, a Seattle skyline drawn in SVG and browser transitions. No gallery assets or site templates are bundled.
+MotionSites, Recent and 60fps.design informed the visual design. The poster layouts and Seattle skyline are original. No gallery assets or site templates are bundled.
 
 ## Audience comparison
 
-The twelve sample responses and the cost assumptions are fictional. They reuse only the Seattle starts and duration identified above. No health or rider data was collected. The service prototype uses Node.js built-in HTTP, cryptography and SQLite modules. The optional container description references the official Node image. No container image is bundled. The second walkthrough uses captured app screens, original text and silent transitions. The design, implementation, sample data, tests, pilot proposal and video were developed with substantial Codex assistance.
+The twelve sample responses and cost assumptions are fictional. Only the Seattle start times and runtime come from the public listing. No health or rider data was collected. The private service uses the HTTP, cryptography and SQLite modules built into Node.js. Its optional container configuration references the official Node image. The second walkthrough uses captured app screens, original text and silent transitions.

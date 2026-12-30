@@ -19,4 +19,4 @@ Open Start-here.html locally. The planner needs no build step or account. Run `n
 
 The public demo runs entirely in the browser with example data. The optional private service was tested locally. The tool models part of Washington’s [John Waldo Act](https://app.leg.wa.gov/RCW/default.aspx?cite=49.60.540), effective January 1, 2026. Staff must verify eligibility and exceptions. No field trial or legal certification has taken place.
 
-The [evidence and credits](app/SOURCES.md) distinguish public Seattle showtimes from simulated choices and document earlier project work, substantial OpenAI Codex assistance, font licenses and original media.
+See [sources and credits](app/SOURCES.md) for the Seattle showtimes, simulation assumptions, earlier prototypes, use of OpenAI Codex and font licenses.
